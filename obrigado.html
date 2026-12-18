@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedido Confirmado! | Kit 3 Corações Love Rain</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes popIn {
+      0% { transform: scale(0.7); opacity: 0; }
+      70% { transform: scale(1.08); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop {
+      animation: popIn 0.55s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-pink-50 via-white to-pink-100 text-slate-800 flex flex-col justify-between">
+
+  <main class="flex-1 flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-lg bg-white rounded-3xl shadow-xl border border-pink-100 p-8 text-center">
+
+      <!-- Ícone de Sucesso -->
+      <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-green-100 flex items-center justify-center animate-pop">
+        <svg class="w-11 h-11 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <span class="inline-block px-3 py-1 rounded-full bg-pink-100 text-pink-600 text-xs font-bold uppercase tracking-wider mb-3">
+        Pagamento Pix Confirmado
+      </span>
+
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">
+        Obrigada pela sua compra!
+      </h1>
+      <p class="text-slate-600 text-sm sm:text-base mb-6">
+        Seu pedido do <strong>Kit com 3 Corações Lip Gloss Love Rain</strong> foi aprovado e já está em preparação para envio.
+      </p>
+
+      <!-- Card de Resumo do Pedido -->
+      <div class="bg-pink-50/70 border border-pink-200 rounded-2xl p-5 text-left space-y-3 mb-6">
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Número do Pedido:</span>
+          <span id="numero-pedido" class="font-bold text-slate-900">#LR-2026</span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Produto:</span>
+          <span class="font-semibold text-slate-800">Kit 3 Corações Love Rain</span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Valor Pago:</span>
+          <span class="font-bold text-green-600">R$ 5,99 (Pix)</span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">Frete:</span>
+          <span class="font-semibold text-green-600">Grátis para todo o Brasil</span>
+        </div>
+        <div class="pt-2 border-t border-pink-200 text-xs text-slate-600 flex items-start gap-2">
+          <span class="text-pink-500 text-base leading-none">📦</span>
+          <span>
+            Seu <strong>código de rastreio</strong> será enviado para o seu e-mail e WhatsApp em até <strong>24 horas úteis</strong>.
+          </span>
+        </div>
+      </div>
+
+      <!-- Suporte -->
+      <p class="text-xs text-slate-500 mb-6">
+        Precisa de ajuda ou tem alguma dúvida sobre o envio?<br />
+        Fale com nosso suporte:
+        <a href="mailto:ofertaseutilidades@terra.com.br" class="text-pink-600 font-semibold hover:underline">
+          ofertaseutilidades@terra.com.br
+        </a>
+      </p>
+
+      <!-- Botão Voltar -->
+      <a href="index.html" class="inline-flex items-center justify-center w-full py-3.5 px-6 rounded-2xl bg-pink-500 hover:bg-pink-600 text-white font-bold shadow-md transition">
+        Voltar para a página inicial
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Rodapé com dados da empresa -->
+  <footer class="bg-white/80 border-t border-pink-100 py-5 px-4 text-center text-xs text-slate-500">
+    <p class="font-semibold text-slate-700">70.534.403 WESLEI CARLOS RIBAS</p>
+    <p>CNPJ: 70.534.403/0001-04</p>
+    <p class="mt-1">Suporte: ofertaseutilidades@terra.com.br</p>
+  </footer>
+
+  <script>
+    // Lê o ID do pedido na URL (ex: obrigado.html?pedido=123456789)
+    const params = new URLSearchParams(window.location.search);
+    const pedido = params.get('pedido') || params.get('id');
+    if (pedido) {
+      document.getElementById('numero-pedido').textContent = `#${pedido}`;
+    }
+  </script>
+</body>
+</html>

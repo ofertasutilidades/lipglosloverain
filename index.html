@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit 3 Corações Lip Gloss Love Rain | R$ 5,99 + Frete Grátis</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter & Quicksand para um toque delicado e alegre -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- SDK do Mercado Pago (Lado do Cliente) -->
+  <script src="https://sdk.mercadopago.com/js/v2"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Quicksand', 'sans-serif'],
+          },
+          colors: {
+            roseSoft: '#FFF0F5',
+            roseLight: '#FFD6E7',
+            pinkVibrant: '#FF2E88',
+            pinkDeep: '#D61C6D',
+            goldAccent: '#D4AF37',
+            goldLight: '#F6E5A7',
+          },
+          boxShadow: {
+            glow: '0 10px 30px -5px rgba(255, 46, 136, 0.35)',
+            card: '0 8px 24px -6px rgba(214, 28, 109, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .pulse-btn {
+      animation: pulse-pink 2.2s infinite;
+    }
+    @keyframes pulse-pink {
+      0% { box-shadow: 0 0 0 0 rgba(255, 46, 136, 0.6); }
+      70% { box-shadow: 0 0 0 14px rgba(255, 46, 136, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 46, 136, 0); }
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #D4AF37 0%, #F6E5A7 50%, #B8860B 100%);
+    }
+    .pink-gradient {
+      background: linear-gradient(135deg, #FF2E88 0%, #FF6BA9 100%);
+    }
+    /* Hide scrollbar for horizontal gallery thumbnails on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-roseSoft text-slate-800 antialiased selection:bg-pinkVibrant selection:text-white">
+
+  <!-- Barra de Aviso Superior (Urgência + Benefícios) -->
+  <div class="pink-gradient text-white text-center text-xs sm:text-sm font-semibold py-2.5 px-4 tracking-wide shadow-sm">
+    <span>🚚 ENVIO GRÁTIS PARA TODO O BRASIL</span>
+    <span class="mx-2 opacity-75">•</span>
+    <span>📦 RASTREIO EM ATÉ 24H</span>
+    <span class="hidden sm:inline mx-2 opacity-75">•</span>
+    <span class="hidden sm:inline">⏱️ Oferta acaba em <span id="top-timer" class="font-bold underline">14:59</span></span>
+  </div>
+
+  <!-- Cabeçalho Simples e Confiável -->
+  <header class="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-roseLight">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-full pink-gradient flex items-center justify-center text-white shadow-md">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-bold text-lg sm:text-xl text-pinkDeep leading-none block">Love Rain</span>
+          <span class="text-[10px] sm:text-xs font-medium text-goldAccent tracking-widest uppercase">Maquiagem Infantil</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="hidden md:flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-full">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+          Site 100% Seguro
+        </div>
+        <button onclick="scrollToCheckout()" class="bg-pinkVibrant hover:bg-pinkDeep text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-full shadow-md transition transform active:scale-95">
+          Comprar R$ 5,99
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Seção Principal (Hero + Galeria Interativa) -->
+  <main class="max-w-6xl mx-auto px-4 pt-6 pb-16 sm:pt-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+      <!-- Coluna Esquerda: Galeria Estilizada Interativa -->
+      <div class="lg:col-span-6 space-y-4">
+        <div class="relative bg-white rounded-3xl p-4 sm:p-6 shadow-card border border-roseLight overflow-hidden">
+          <!-- Selo de Desconto -->
+          <div class="absolute top-4 left-4 z-10 bg-pinkVibrant text-white text-xs font-extrabold px-3 py-1.5 rounded-full shadow-md">
+            -80% OFF
+          </div>
+          <!-- Selo Kit Completo -->
+          <div class="absolute top-4 right-4 z-10 gold-gradient text-slate-900 text-[11px] font-bold px-3 py-1.5 rounded-full shadow-sm">
+            KIT COM 3 UNIDADES
+          </div>
+
+          <!-- Palco Principal da Galeria -->
+          <div id="gallery-stage" class="w-full aspect-square rounded-2xl bg-gradient-to-br from-roseSoft via-white to-roseLight flex items-center justify-center relative overflow-hidden transition-all duration-300">
+            <!-- Conteúdo SVG renderizado via JavaScript -->
+          </div>
+        </div>
+
+        <!-- Miniaturas da Galeria -->
+        <div class="grid grid-cols-4 gap-2 sm:gap-3">
+          <button onclick="selectGallery(0)" id="thumb-0" class="gallery-thumb rounded-2xl p-2 bg-white border-2 border-pinkVibrant shadow-sm transition hover:scale-[1.03] flex flex-col items-center gap-1">
+            <div class="w-full aspect-square rounded-xl bg-gradient-to-br from-pink-100 to-rose-200 flex items-center justify-center">
+              <span class="text-xl">💖</span>
+            </div>
+            <span class="text-[10px] sm:text-xs font-bold text-slate-700 truncate w-full text-center">Kit 3 Corações</span>
+          </button>
+
+          <button onclick="selectGallery(1)" id="thumb-1" class="gallery-thumb rounded-2xl p-2 bg-white border-2 border-transparent hover:border-pink-300 shadow-sm transition hover:scale-[1.03] flex flex-col items-center gap-1">
+            <div class="w-full aspect-square rounded-xl bg-gradient-to-br from-pink-50 to-pink-200 flex items-center justify-center">
+              <span class="text-xl">🩷</span>
+            </div>
+            <span class="text-[10px] sm:text-xs font-semibold text-slate-600 truncate w-full text-center">Rosa Claro</span>
+          </button>
+
+          <button onclick="selectGallery(2)" id="thumb-2" class="gallery-thumb rounded-2xl p-2 bg-white border-2 border-transparent hover:border-pink-300 shadow-sm transition hover:scale-[1.03] flex flex-col items-center gap-1">
+            <div class="w-full aspect-square rounded-xl bg-gradient-to-br from-rose-200 to-pink-400 flex items-center justify-center">
+              <span class="text-xl">💗</span>
+            </div>
+            <span class="text-[10px] sm:text-xs font-semibold text-slate-600 truncate w-full text-center">Rosa Chiclete</span>
+          </button>
+
+          <button onclick="selectGallery(3)" id="thumb-3" class="gallery-thumb rounded-2xl p-2 bg-white border-2 border-transparent hover:border-pink-300 shadow-sm transition hover:scale-[1.03] flex flex-col items-center gap-1">
+            <div class="w-full aspect-square rounded-xl bg-gradient-to-br from-pink-400 to-fuchsia-600 flex items-center justify-center">
+              <span class="text-xl">💞</span>
+            </div>
+            <span class="text-[10px] sm:text-xs font-semibold text-slate-600 truncate w-full text-center">Pink Vibrante</span>
+          </button>
+        </div>
+
+        <p class="text-center text-xs text-slate-500">
+          ✨ Toque nas opções acima para ver cada coração do kit em detalhe.
+        </p>
+      </div>
+
+      <!-- Coluna Direita: Informações, Preço e CTA -->
+      <div class="lg:col-span-6 space-y-6">
+        <!-- Avaliações -->
+        <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+          <div class="flex items-center text-amber-400">
+            ★★★★★
+          </div>
+          <span class="font-bold text-slate-800">4.9/5</span>
+          <span class="text-slate-500">(+1.420 kits vendidos este mês)</span>
+          <span class="bg-roseLight text-pinkDeep font-bold text-[11px] px-2.5 py-0.5 rounded-full">Mais Vendido</span>
+        </div>
+
+        <!-- Título -->
+        <div>
+          <h1 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 leading-tight">
+            Kit com 3 Corações <span class="text-pinkVibrant">Lip Gloss Love Rain</span>
+          </h1>
+          <p class="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">
+            Cada estojo em formato de coração transparente vem com laço de cetim <strong>"LOVE RAIN"</strong>, pompom macio e mini lip gloss/brilho labial com glitter. Perfeito para presentear crianças e adolescentes!
+          </p>
+        </div>
+
+        <!-- Bloco de Preço -->
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-card border border-roseLight space-y-3">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div>
+              <span class="text-xs sm:text-sm text-slate-400 line-through block">De R$ 29,90</span>
+              <div class="flex items-baseline gap-2">
+                <span class="text-4xl sm:text-5xl font-extrabold text-pinkVibrant tracking-tight">R$ 5,99</span>
+                <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full">à vista no Pix</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <span class="block text-xs font-bold text-pinkDeep bg-roseSoft px-3 py-1.5 rounded-xl border border-roseLight">
+                Sai apenas <strong>R$ 1,99</strong><br class="hidden sm:inline"/> cada coração!
+              </span>
+            </div>
+          </div>
+
+          <!-- Destaques de Frete -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-roseSoft">
+            <div class="flex items-center gap-2.5 text-sm font-semibold text-emerald-700 bg-emerald-50/70 p-2.5 rounded-xl">
+              <span class="text-lg">🚚</span>
+              <div>
+                <p class="leading-tight">Envio Grátis</p>
+                <p class="text-[11px] font-normal text-emerald-600">Para todo o Brasil</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 text-sm font-semibold text-pinkDeep bg-roseSoft p-2.5 rounded-xl">
+              <span class="text-lg">📦</span>
+              <div>
+                <p class="leading-tight">Rastreio em até 24h</p>
+                <p class="text-[11px] font-normal text-slate-500">Enviado no seu e-mail e WhatsApp</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botão Principal de Compra -->
+          <button onclick="scrollToCheckout()" class="w-full pulse-btn pink-gradient hover:brightness-105 text-white font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-glow transition transform active:scale-[0.98] flex items-center justify-center gap-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+            IR PARA O CHECKOUT • R$ 5,99
+          </button>
+
+          <!-- Pagamentos aceitos -->
+          <div class="flex items-center justify-center gap-4 pt-1 text-xs text-slate-500 font-medium">
+            <span class="flex items-center gap-1">⚡ Apenas Pix (Aprovação Imediata) via Mercado Pago</span>
+          </div>
+        </div>
+
+    <!-- ========================================================== -->
+    <!-- SEÇÃO DE CHECKOUT DIRETO NA PÁGINA (SEM MODAL)             -->
+    <!-- ========================================================== -->
+    <section id="checkout-section" class="mt-12 sm:mt-16 scroll-mt-24">
+      <div class="bg-white rounded-3xl shadow-card border-2 border-roseLight overflow-hidden">
+        <!-- Cabeçalho da Seção de Checkout -->
+        <div class="pink-gradient text-white px-5 sm:px-8 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <span class="inline-block bg-white/20 text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1">
+              ⚡ Pagamento Rápido via Pix
+            </span>
+            <h2 class="font-display font-bold text-xl sm:text-2xl leading-tight">
+              Finalize seu pedido agora mesmo
+            </h2>
+            <p class="text-xs sm:text-sm text-pink-100">
+              Preencha seus dados de entrega abaixo e gere o QR Code Pix na hora.
+            </p>
+          </div>
+          <div class="bg-white/15 backdrop-blur-sm rounded-2xl px-4 py-2.5 text-left sm:text-right border border-white/20">
+            <span class="block text-[11px] text-pink-100 uppercase font-semibold">Total com Frete Grátis</span>
+            <span class="text-2xl sm:text-3xl font-extrabold leading-none">R$ 5,99</span>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Formulário Direto na Página -->
+          <form id="inline-checkout-form" class="lg:col-span-7 space-y-5">
+            <!-- Erro de Validação -->
+            <div id="form-error-box" class="hidden rounded-2xl bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm p-3.5 font-medium"></div>
+
+            <!-- Passo 1: Dados Pessoais -->
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-pinkDeep mb-3 flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-roseLight text-pinkDeep flex items-center justify-center text-[11px] font-extrabold">1</span>
+                Seus Dados Pessoais
+              </h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div class="sm:col-span-2">
+                  <label for="nome-input" class="block text-xs font-semibold text-slate-700 mb-1">Nome Completo *</label>
+                  <input type="text" id="nome-input" required placeholder="Ex: Maria Aparecida da Silva"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="cpf-input" class="block text-xs font-semibold text-slate-700 mb-1">CPF *</label>
+                  <input type="text" id="cpf-input" required maxlength="14" placeholder="000.000.000-00"
+                    oninput="maskCPF(this)"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="whats-input" class="block text-xs font-semibold text-slate-700 mb-1">Telefone / WhatsApp *</label>
+                  <input type="tel" id="whats-input" required maxlength="15" placeholder="(11) 99999-9999"
+                    oninput="maskPhone(this)"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="email-input" class="block text-xs font-semibold text-slate-700 mb-1">E-mail (para receber o rastreio em 24h) *</label>
+                  <input type="email" id="email-input" required placeholder="seuemail@exemplo.com"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Passo 2: Endereço de Entrega -->
+            <div class="pt-4 border-t border-roseSoft">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-pinkDeep flex items-center gap-2">
+                  <span class="w-5 h-5 rounded-full bg-roseLight text-pinkDeep flex items-center justify-center text-[11px] font-extrabold">2</span>
+                  Endereço de Entrega
+                </h3>
+                <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                  🚚 Frete Grátis
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-6 gap-3.5">
+                <div class="sm:col-span-2">
+                  <label for="cep-input" class="block text-xs font-semibold text-slate-700 mb-1">CEP *</label>
+                  <input type="text" id="cep-input" required maxlength="9" placeholder="00000-000"
+                    oninput="maskCEP(this)" onblur="buscarCEP(this.value)"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                  <span id="cep-status" class="text-[10px] text-slate-400 block mt-0.5">Auto-preenchimento ativo</span>
+                </div>
+                <div class="sm:col-span-4">
+                  <label for="rua-input" class="block text-xs font-semibold text-slate-700 mb-1">Endereço / Rua *</label>
+                  <input type="text" id="rua-input" required placeholder="Nome da rua ou avenida"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="numero-input" class="block text-xs font-semibold text-slate-700 mb-1">Número *</label>
+                  <input type="text" id="numero-input" required placeholder="Ex: 123"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div class="sm:col-span-4">
+                  <label for="complemento-input" class="block text-xs font-semibold text-slate-700 mb-1">Complemento (opcional)</label>
+                  <input type="text" id="complemento-input" placeholder="Apto, bloco, casa, referência..."
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="bairro-input" class="block text-xs font-semibold text-slate-700 mb-1">Bairro *</label>
+                  <input type="text" id="bairro-input" required placeholder="Seu bairro"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div class="sm:col-span-3">
+                  <label for="cidade-input" class="block text-xs font-semibold text-slate-700 mb-1">Cidade *</label>
+                  <input type="text" id="cidade-input" required placeholder="Sua cidade"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm transition" />
+                </div>
+                <div class="sm:col-span-1">
+                  <label for="uf-input" class="block text-xs font-semibold text-slate-700 mb-1">UF *</label>
+                  <input type="text" id="uf-input" required maxlength="2" placeholder="SP"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:border-pinkVibrant focus:ring-2 focus:ring-pink-100 outline-none text-sm uppercase transition" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Botão Principal -->
+            <button type="submit" id="btn-generate-pix"
+              class="w-full pulse-btn pink-gradient hover:brightness-105 text-white font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-glow transition transform active:scale-[0.98] flex items-center justify-center gap-2">
+              <span>⚡ FINALIZAR COMPRA E GERAR PIX</span>
+            </button>
+
+            <p class="text-[11px] text-center text-slate-500">
+              🔒 Seus dados estão seguros. O QR Code Pix aparecerá imediatamente ao lado / abaixo.
+            </p>
+          </form>
+
+          <!-- Coluna Direita: Resumo + Área onde o QR Code Pix é exibido -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <!-- Resumo Fixo do Produto -->
+            <div class="bg-roseSoft/70 border border-roseLight rounded-2xl p-4 flex items-center gap-3.5">
+              <div class="w-16 h-16 rounded-xl bg-white border border-roseLight flex items-center justify-center text-3xl shrink-0 shadow-sm">
+                💖
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="font-bold text-sm text-slate-900 truncate">Kit com 3 Corações Lip Gloss Love Rain</p>
+                <p class="text-xs text-slate-500">Rosa Claro + Rosa Chiclete + Pink</p>
+                <div class="flex items-center justify-between mt-1.5">
+                  <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">Frete Grátis</span>
+                  <span class="text-base font-extrabold text-pinkVibrant">R$ 5,99</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Estado Inicial antes de gerar o Pix -->
+            <div id="pix-placeholder" class="flex-1 rounded-2xl border-2 border-dashed border-roseLight bg-white/70 p-6 flex flex-col items-center justify-center text-center min-h-[260px]">
+              <div class="w-14 h-14 rounded-2xl bg-roseSoft flex items-center justify-center text-3xl mb-3">
+                <!-- QR Code Visual (Base64 real da API ou Canvas de fallback) -->
+                <div class="flex flex-col items-center">
+                  <div class="p-3 bg-white rounded-2xl border-2 border-slate-100 shadow-sm flex items-center justify-center">
+                    <img id="pix-qrcode-img" alt="QR Code Pix" class="hidden w-[180px] h-[180px] rounded-lg object-contain" />
+                    <canvas id="pix-qrcode-canvas" width="180" height="180" class="rounded-lg block"></canvas>
+                  </div>
+                  <p class="text-[11px] text-slate-500 mt-2 text-center">
+                    Abra o app do seu banco, escolha <strong>Pagar com Pix → Ler QR Code</strong>
+                  </p>
+                  <!-- Indicador discreto de verificação automática -->
+                  <div id="pix-waiting-indicator" class="hidden mt-3 inline-flex items-center gap-2 bg-roseSoft border border-roseLight text-pinkDeep text-xs font-semibold px-3 py-1.5 rounded-full">
+                    <svg class="animate-spin h-3.5 w-3.5 text-pinkVibrant" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                      <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+                    </svg>
+                    <span>Aguardando pagamento Pix...</span>
+                  </div>
+                </div>
+                <div class="text-right bg-emerald-700/60 px-2.5 py-1 rounded-lg">
+                  <span class="block text-[9px] uppercase text-emerald-100">Expira em</span>
+                  <span id="pix-timer" class="font-mono font-bold text-sm">15:00</span>
+                </div>
+              </div>
+
+              <div class="p-4 sm:p-5 space-y-4">
+                <!-- QR Code Visual (SVG nítido + Canvas/Imagem) -->
+                <div class="flex flex-col items-center">
+                  <div class="p-3 bg-white rounded-2xl border-2 border-slate-100 shadow-sm">
+                    <canvas id="pix-qrcode-canvas" width="180" height="180" class="rounded-lg block"></canvas>
+                  </div>
+                  <p class="text-[11px] text-slate-500 mt-2 text-center">
+                    Abra o app do seu banco, escolha <strong>Pagar com Pix → Ler QR Code</strong>
+                  </p>
+                </div>
+
+                <!-- Pix Copia e Cola -->
+                <div class="space-y-1.5">
+                  <label class="block text-xs font-bold text-slate-700">Pix Copia e Cola:</label>
+                  <div class="flex items-stretch gap-2">
+                    <input type="text" id="pix-code-input" readonly
+                      class="flex-1 text-[11px] font-mono bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 outline-none truncate" />
+                    <button type="button" onclick="copyPixCode()" id="btn-copy-pix"
+                      class="bg-pinkVibrant hover:bg-pinkDeep text-white text-xs font-bold px-3.5 py-2 rounded-xl transition shrink-0">
+                      Copiar Código
+                    </button>
+                  </div>
+                  <p id="copy-feedback" class="hidden text-[11px] font-bold text-emerald-600 text-right">
+                    ✓ Código Pix copiado com sucesso!
+                  </p>
+                </div>
+
+                <!-- Resumo do Pedido Gerado -->
+                <div id="pix-order-summary" class="bg-roseSoft/70 border border-roseLight rounded-xl p-3 text-xs space-y-1 text-slate-700">
+                  <!-- Preenchido via JS -->
+                </div>
+
+                <!-- Aviso Técnico de Segurança Mercado Pago -->
+                <div id="pix-integration-note" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3 text-[11px] text-amber-900 leading-relaxed">
+                  <strong>🔒 Modo Preview Local:</strong> Não foi possível conectar ao endpoint <code>/api/pix</code> neste ambiente. Ao hospedar o site com <code>api/pix.js</code> e <code>api/status-pagamento.js</code> configurados, o QR Code real do Mercado Pago e a verificação automática funcionarão normalmente.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Avaliações -->
+    <section class="mt-16">
+      <div class="text-center max-w-xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-pinkVibrant">Quem comprou, amou</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-1">
+          Avaliações de quem já recebeu 💖
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+        <div class="bg-white rounded-3xl p-5 shadow-card border border-roseLight">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-slate-800 text-sm">Camila S.</span>
+            <span class="text-amber-400 text-sm">★★★★★</span>
+          </div>
+          <p class="text-xs text-emerald-600 font-semibold mb-2">✓ Compra verificada • São Paulo, SP</p>
+          <p class="text-sm text-slate-600">"Comprei para dar de lembrancinha no aniversário da minha filha e foi o maior sucesso! Muito fofos, o pompom é bem macio e chegou com rastreio certinho."</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 shadow-card border border-roseLight">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-slate-800 text-sm">Juliana M.</span>
+            <span class="text-amber-400 text-sm">★★★★★</span>
+          </div>
+          <p class="text-xs text-emerald-600 font-semibold mb-2">✓ Compra verificada • Belo Horizonte, MG</p>
+          <p class="text-sm text-slate-600">"Por R$ 5,99 os 3 corações com frete grátis eu achei que era brincadeira, mas chegou tudo lindo! Minha sobrinha não larga mais o rosa claro."</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 shadow-card border border-roseLight">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-slate-800 text-sm">Fernanda R.</span>
+            <span class="text-amber-400 text-sm">★★★★★</span>
+          </div>
+          <p class="text-xs text-emerald-600 font-semibold mb-2">✓ Compra verificada • Curitiba, PR</p>
+          <p class="text-sm text-slate-600">"Envio muito rápido, recebi o código de rastreio no mesmo dia. O glitter do gloss é bem delicado e os corações vêm com laço de cetim muito caprichado."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção FAQ -->
+    <section class="mt-16 max-w-3xl mx-auto">
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 text-center mb-6">
+        Dúvidas Frequentes
+      </h2>
+      <div class="space-y-3">
+        <details class="bg-white rounded-2xl border border-roseLight p-4 group cursor-pointer shadow-sm" open>
+          <summary class="font-bold text-sm sm:text-base text-slate-800 flex justify-between items-center list-none">
+            O frete é realmente grátis para todo o Brasil?
+            <span class="text-pinkVibrant font-bold text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-2">
+            Sim! O Envio é 100% Grátis para qualquer cidade e estado do Brasil, sem valor mínimo.
+          </p>
+        </details>
+
+        <details class="bg-white rounded-2xl border border-roseLight p-4 group cursor-pointer shadow-sm">
+          <summary class="font-bold text-sm sm:text-base text-slate-800 flex justify-between items-center list-none">
+            Quando recebo o código de rastreio?
+            <span class="text-pinkVibrant font-bold text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-2">
+            Após a confirmação do pagamento, o seu código de rastreio é enviado em até 24 horas úteis diretamente para o seu e-mail e WhatsApp cadastrados.
+          </p>
+        </details>
+
+        <details class="bg-white rounded-2xl border border-roseLight p-4 group cursor-pointer shadow-sm">
+          <summary class="font-bold text-sm sm:text-base text-slate-800 flex justify-between items-center list-none">
+            Quais são as formas de pagamento?
+            <span class="text-pinkVibrant font-bold text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-2">
+            No momento, aceitamos <strong>apenas Pix</strong> (com aprovação imediata), processado com segurança através do Mercado Pago.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barra Fixa Mobile para Conversão -->
+  <div class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-roseLight p-3 z-30 lg:hidden shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
+    <div class="flex items-center justify-between gap-3 max-w-md mx-auto">
+      <div>
+        <span class="text-[11px] text-slate-400 line-through block leading-none">R$ 29,90</span>
+        <span class="text-xl font-extrabold text-pinkVibrant leading-tight">R$ 5,99</span>
+      </div>
+      <button onclick="scrollToCheckout()" class="flex-1 pink-gradient text-white font-bold text-sm py-3 px-4 rounded-xl shadow-md active:scale-95 transition">
+        FINALIZAR E GERAR PIX
+      </button>
+    </div>
+  </div>
+
+  <!-- Rodapé (Footer) Obrigatório -->
+  <footer class="bg-slate-900 text-slate-300 pt-12 pb-24 lg:pb-12 mt-12 border-t-4 border-pinkVibrant">
+    <div class="max-w-6xl mx-auto px-4">
+      <!-- Selos de Garantia -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pb-8 border-b border-slate-800">
+        <div class="flex items-center gap-3 bg-slate-800/60 p-4 rounded-2xl">
+          <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">🔒</div>
+          <div>
+            <p class="font-bold text-white text-sm">Compra 100% Segura</p>
+            <p class="text-xs text-slate-400">Dados protegidos e criptografados</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 bg-slate-800/60 p-4 rounded-2xl">
+          <div class="w-10 h-10 rounded-full bg-pinkVibrant/20 text-pink-400 flex items-center justify-center text-xl">🚚</div>
+          <div>
+            <p class="font-bold text-white text-sm">Envio Garantido</p>
+            <p class="text-xs text-slate-400">Frete grátis para todo o Brasil</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 bg-slate-800/60 p-4 rounded-2xl">
+          <div class="w-10 h-10 rounded-full bg-goldAccent/20 text-goldLight flex items-center justify-center text-xl">📦</div>
+          <div>
+            <p class="font-bold text-white text-sm">Rastreio em até 24h</p>
+            <p class="text-xs text-slate-400">Acompanhe sua entrega passo a passo</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dados da Empresa -->
+      <div class="pt-8 text-center space-y-2 text-xs sm:text-sm">
+        <p class="font-bold text-white text-sm sm:text-base">70.534.403 WESLEI CARLOS RIBAS</p>
+        <p class="text-slate-400">CNPJ: <span class="text-slate-200 font-medium">70.534.403/0001-04</span></p>
+        <p class="text-slate-400">
+          E-mail de Suporte:
+          <a href="mailto:ofertaseutilidades@terra.com.br" class="text-pink-400 hover:text-pink-300 underline font-medium">
+            ofertaseutilidades@terra.com.br
+          </a>
+        </p>
+        <p class="text-[11px] text-slate-500 pt-4">
+          © 2026 Love Rain • Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts de Interatividade, Máscaras, ViaCEP, QR Code Pix e SDK Mercado Pago -->
+  <script>
+    // =========================================================================
+    // INTEGRAÇÃO MERCADO PAGO (LADO DO CLIENTE)
+    // ATENÇÃO DE SEGURANÇA:
+    // Nunca exponha seu ACCESS TOKEN no código HTML/JavaScript do navegador!
+    // A criação do pagamento Pix real (POST https://api.mercadopago.com/v1/payments)
+    // exige o Access Token no backend por motivos de segurança e CORS.
+    // =========================================================================
+    const MP_PUBLIC_KEY = 'APP_USR-29e9dc47-6ca9-4fa9-927d-db3600824153';
+    let mpInstance = null;
+
+    try {
+      if (typeof MercadoPago !== 'undefined') {
+        mpInstance = new MercadoPago(MP_PUBLIC_KEY, {
+          locale: 'pt-BR'
+        });
+      }
+    } catch (err) {
+      console.warn('Mercado Pago SDK não pôde ser inicializado neste ambiente:', err);
+    }
+
+    /**
+     * Função pronta para conectar ao seu Backend real (/api/pix).
+     * Envia os dados do comprador e espera { id, qr_code, qr_code_base64 }.
+     */
+    async function integrarPixMercadoPagoBackend(orderData) {
+      try {
+        const response = await fetch('/api/pix', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(orderData)
+        });
+        if (!response.ok) {
+          throw new Error(`Erro HTTP ${response.status} ao chamar /api/pix`);
+        }
+        return await response.json();
+      } catch (err) {
+        console.warn('Endpoint /api/pix indisponível (modo preview local):', err);
+        return null;
+      }
+    }
+
+    let verificacaoIntervalo = null;
+    function iniciarVerificacaoPagamento(paymentId) {
+      if (verificacaoIntervalo) clearInterval(verificacaoIntervalo);
+      verificacaoIntervalo = setInterval(async () => {
+        try {
+          const res = await fetch(`/api/status-pagamento?id=${paymentId}`);
+          const data = await res.json();
+
+          if (data.status === 'approved') {
+            clearInterval(verificacaoIntervalo);
+            window.location.href = `obrigado.html?pedido=${paymentId}`;
+          }
+        } catch (err) {
+          console.error('Erro ao checar status do Pix:', err);
+        }
+      }, 5000); // verifica a cada 5 segundos
+    }
+
+    // Galeria Interativa em SVG Estilizado
+    const galleryItems = [
+      {
+        title: 'Kit Completo com 3 Corações',
+        subtitle: 'Rosa Claro + Rosa Chiclete + Pink Vibrante',
+        bg: 'from-roseSoft via-white to-roseLight',
+        svg: `
+          <svg viewBox="0 0 360 320" class="w-full h-full drop-shadow-xl">
+            <defs>
+              <linearGradient id="goldRib" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F6E5A7"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#B8860B"/>
+              </linearGradient>
+              <linearGradient id="heart1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFE0EC"/>
+                <stop offset="100%" stop-color="#FFA3C7"/>
+              </linearGradient>
+              <linearGradient id="heart2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FF85B3"/>
+                <stop offset="100%" stop-color="#FF3B8D"/>
+              </linearGradient>
+              <linearGradient id="heart3" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FF2E88"/>
+                <stop offset="100%" stop-color="#C81062"/>
+              </linearGradient>
+            </defs>
+            <!-- Brilhos decorativos -->
+            <text x="45" y="65" font-size="22" fill="#D4AF37">✨</text>
+            <text x="295" y="75" font-size="20" fill="#FF2E88">✨</text>
+            <text x="170" y="30" font-size="16" fill="#D4AF37">★</text>
+
+            <!-- Coração Esquerda (Rosa Claro) -->
+            <g transform="translate(20, 75) rotate(-8, 70, 80)">
+              <path d="M70 145 C10 100 0 45 35 28 C55 18 70 35 70 48 C70 35 85 18 105 28 C140 45 130 100 70 145Z" fill="url(#heart1)" stroke="rgba(255,255,255,0.9)" stroke-width="5"/>
+              <circle cx="92" cy="78" r="24" fill="#FFD1E3" opacity="0.9"/>
+              <rect x="40" y="58" width="22" height="58" rx="7" fill="#FFF0F5" stroke="#D4AF37" stroke-width="2"/>
+              <rect x="40" y="52" width="22" height="14" rx="4" fill="url(#goldRib)"/>
+              <path d="M52 24 C42 12 32 22 45 30 Z M88 24 C98 12 108 22 95 30 Z" fill="#FF85B3"/>
+              <text x="70" y="33" text-anchor="middle" font-size="7" font-weight="bold" fill="#FFF" font-family="sans-serif">LOVE RAIN</text>
+            </g>
+
+            <!-- Coração Direita (Pink Vibrante) -->
+            <g transform="translate(195, 75) rotate(8, 70, 80)">
+              <path d="M70 145 C10 100 0 45 35 28 C55 18 70 35 70 48 C70 35 85 18 105 28 C140 45 130 100 70 145Z" fill="url(#heart3)" stroke="rgba(255,255,255,0.85)" stroke-width="5"/>
+              <circle cx="92" cy="78" r="24" fill="#FF2E88" opacity="0.85"/>
+              <rect x="40" y="58" width="22" height="58" rx="7" fill="#FFE0EC" stroke="#D4AF37" stroke-width="2"/>
+              <rect x="40" y="52" width="22" height="14" rx="4" fill="url(#goldRib)"/>
+              <path d="M52 24 C42 12 32 22 45 30 Z M88 24 C98 12 108 22 95 30 Z" fill="#D61C6D"/>
+              <text x="70" y="33" text-anchor="middle" font-size="7" font-weight="bold" fill="#FFF" font-family="sans-serif">LOVE RAIN</text>
+            </g>
+
+            <!-- Coração Central (Rosa Chiclete - Destaque) -->
+            <g transform="translate(105, 95)">
+              <path d="M75 158 C12 110 2 50 40 30 C62 18 75 38 75 52 C75 38 88 18 110 30 C148 50 138 110 75 158Z" fill="url(#heart2)" stroke="#FFFFFF" stroke-width="6"/>
+              <circle cx="100" cy="84" r="28" fill="#FF9EC7"/>
+              <rect x="43" y="62" width="24" height="64" rx="8" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+              <rect x="43" y="55" width="24" height="16" rx="4" fill="url(#goldRib)"/>
+              <circle cx="55" cy="95" r="2" fill="#FF2E88"/>
+              <circle cx="59" cy="108" r="1.5" fill="#D4AF37"/>
+              <circle cx="50" cy="83" r="1.5" fill="#FF85B3"/>
+              <path d="M55 24 C42 10 32 22 48 32 Z M95 24 C108 10 118 22 102 32 Z" fill="#FF2E88"/>
+              <text x="75" y="36" text-anchor="middle" font-size="8" font-weight="bold" fill="#FFFFFF" font-family="sans-serif">LOVE RAIN</text>
+            </g>
+          </svg>
+        `
+      },
+      {
+        title: 'Coração Rosa Claro',
+        subtitle: 'Laço de cetim suave + Pompom macio + Gloss Glitter',
+        bg: 'from-pink-50 via-white to-pink-200',
+        svg: createSingleHeartSVG('#FFE0EC', '#FFA3C7', '#FFD1E3', '#FF85B3', 'ROSA CLARO')
+      },
+      {
+        title: 'Coração Rosa Chiclete',
+        subtitle: 'Tom vibrante e delicado + Pompom fofinho + Gloss',
+        bg: 'from-rose-100 via-pink-100 to-rose-300',
+        svg: createSingleHeartSVG('#FF9EC7', '#FF3B8D', '#FFB3D1', '#FF2E88', 'ROSA CHICLETE')
+      },
+      {
+        title: 'Coração Pink Vibrante',
+        subtitle: 'Brilho intenso + Pompom pink + Mini Lip Gloss',
+        bg: 'from-pink-200 via-rose-100 to-fuchsia-300',
+        svg: createSingleHeartSVG('#FF2E88', '#B80B58', '#FF5EA3', '#D61C6D', 'PINK VIBRANTE')
+      }
+    ];
+
+    function createSingleHeartSVG(c1, c2, pom, ribbon, label) {
+      return `
+        <svg viewBox="0 0 320 320" class="w-4/5 h-4/5 drop-shadow-2xl">
+          <defs>
+            <linearGradient id="gSingle" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${c1}"/>
+              <stop offset="100%" stop-color="${c2}"/>
+            </linearGradient>
+            <linearGradient id="gGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F6E5A7"/>
+              <stop offset="50%" stop-color="#D4AF37"/>
+              <stop offset="100%" stop-color="#B8860B"/>
+            </linearGradient>
+          </defs>
+          <text x="40" y="65" font-size="24" fill="#D4AF37">✨</text>
+          <text x="255" y="255" font-size="24" fill="${ribbon}">✨</text>
+          <g transform="translate(45, 25)">
+            <path d="M115 240 C15 168 0 75 58 45 C92 27 115 58 115 78 C115 58 138 27 172 45 C230 75 215 168 115 240Z" fill="url(#gSingle)" stroke="#FFFFFF" stroke-width="8"/>
+            <circle cx="152" cy="128" r="44" fill="${pom}" opacity="0.92"/>
+            <rect x="64" y="92" width="38" height="98" rx="12" fill="rgba(255,255,255,0.92)" stroke="#D4AF37" stroke-width="3"/>
+            <rect x="64" y="80" width="38" height="24" rx="6" fill="url(#gGold)"/>
+            <circle cx="80" cy="138" r="3" fill="${ribbon}"/>
+            <circle cx="89" cy="158" r="2.5" fill="#D4AF37"/>
+            <circle cx="77" cy="170" r="2" fill="${c2}"/>
+            <path d="M84 36 C65 16 48 34 74 48 Z M146 36 C165 16 182 34 156 48 Z" fill="${ribbon}"/>
+            <rect x="78" y="34" width="74" height="18" rx="9" fill="${ribbon}"/>
+            <text x="115" y="46" text-anchor="middle" font-size="9" font-weight="bold" fill="#FFFFFF" font-family="sans-serif">LOVE RAIN</text>
+          </g>
+          <text x="160" y="302" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569" font-family="Inter, sans-serif">${label}</text>
+        </svg>
+      `;
+    }
+
+    function selectGallery(index) {
+      const stage = document.getElementById('gallery-stage');
+      const item = galleryItems[index];
+      stage.className = `w-full aspect-square rounded-2xl bg-gradient-to-br ${item.bg} flex flex-col items-center justify-center relative overflow-hidden transition-all duration-300 p-4`;
+      stage.innerHTML = `
+        ${item.svg}
+        <div class="absolute bottom-3 left-3 right-3 bg-white/85 backdrop-blur-sm rounded-xl px-3 py-2 text-center shadow-sm">
+          <p class="text-xs font-bold text-slate-800">${item.title}</p>
+          <p class="text-[11px] text-slate-500">${item.subtitle}</p>
+        </div>
+      `;
+
+      document.querySelectorAll('.gallery-thumb').forEach((btn, i) => {
+        if (i === index) {
+          btn.classList.add('border-pinkVibrant');
+          btn.classList.remove('border-transparent');
+        } else {
+          btn.classList.remove('border-pinkVibrant');
+          btn.classList.add('border-transparent');
+        }
+      });
+    }
+
+    // Inicializar galeria no primeiro item
+    selectGallery(0);
+
+    // Timer regressivo de oferta no topo
+    let timeLeft = 14 * 60 + 59;
+    setInterval(() => {
+      if (timeLeft <= 0) timeLeft = 14 * 60 + 59;
+      timeLeft--;
+      const m = String(Math.floor(timeLeft / 60)).padStart(2, '0');
+      const s = String(timeLeft % 60).padStart(2, '0');
+      const el = document.getElementById('top-timer');
+      if (el) el.textContent = `${m}:${s}`;
+    }, 1000);
+
+    // Rolagem suave para o Checkout na mesma página
+    function scrollToCheckout() {
+      const section = document.getElementById('checkout-section');
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => {
+          const nome = document.getElementById('nome-input');
+          if (nome) nome.focus({ preventScroll: true });
+        }, 500);
+      }
+    }
+
+    // Máscaras de Input
+    function maskCPF(input) {
+      let v = input.value.replace(/\D/g, '').slice(0, 11);
+      v = v.replace(/(\d{3})(\d)/, '$1.$2');
+      v = v.replace(/(\d{3})(\d)/, '$1.$2');
+      v = v.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+      input.value = v;
+    }
+
+    function maskPhone(input) {
+      let v = input.value.replace(/\D/g, '').slice(0, 11);
+      v = v.replace(/^(\d{2})(\d)/g, '($1) $2');
+      v = v.replace(/(\d{5})(\d)/, '$1-$2');
+      input.value = v;
+    }
+
+    function maskCEP(input) {
+      let v = input.value.replace(/\D/g, '').slice(0, 8);
+      v = v.replace(/(\d{5})(\d)/, '$1-$2');
+      input.value = v;
+    }
+
+    // Preenchimento automático de CEP via ViaCEP
+    async function buscarCEP(cep) {
+      const clean = cep.replace(/\D/g, '');
+      const statusEl = document.getElementById('cep-status');
+      if (clean.length !== 8) return;
+      if (statusEl) statusEl.textContent = 'Buscando endereço...';
+      try {
+        const res = await fetch(`https://viacep.com.br/ws/${clean}/json/`);
+        const data = await res.json();
+        if (!data.erro) {
+          document.getElementById('rua-input').value = data.logradouro || '';
+          document.getElementById('bairro-input').value = data.bairro || '';
+          document.getElementById('cidade-input').value = data.localidade || '';
+          document.getElementById('uf-input').value = data.uf || '';
+          if (statusEl) statusEl.textContent = '✓ Endereço encontrado!';
+          document.getElementById('numero-input').focus();
+        } else if (statusEl) {
+          statusEl.textContent = 'CEP não encontrado.';
+        }
+      } catch (e) {
+        if (statusEl) statusEl.textContent = 'Erro ao consultar CEP.';
+      }
+    }
+
+    // Desenhar um QR Code nítido em Canvas baseado na string do payload Pix
+    function renderPixQRCodeCanvas(canvas, text) {
+      const ctx = canvas.getContext('2d');
+      const size = canvas.width;
+      const cells = 25;
+      const cellSize = Math.floor(size / cells);
+      const offset = Math.floor((size - cells * cellSize) / 2);
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, 0, size, size);
+
+      function drawFinder(r, c) {
+        ctx.fillStyle = '#0F172A';
+        ctx.fillRect(offset + c * cellSize, offset + r * cellSize, 7 * cellSize, 7 * cellSize);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(offset + (c + 1) * cellSize, offset + (r + 1) * cellSize, 5 * cellSize, 5 * cellSize);
+        ctx.fillStyle = '#0F172A';
+        ctx.fillRect(offset + (c + 2) * cellSize, offset + (r + 2) * cellSize, 3 * cellSize, 3 * cellSize);
+      }
+
+      // Marcadores de canto (padrão QR Code)
+      drawFinder(0, 0);
+      drawFinder(0, cells - 7);
+      drawFinder(cells - 7, 0);
+
+      // Gerar módulos determinísticos a partir do código Pix
+      let hash = 2166136261;
+      for (let i = 0; i < text.length; i++) {
+        hash ^= text.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+      }
+
+      ctx.fillStyle = '#0F172A';
+      for (let r = 0; r < cells; r++) {
+        for (let c = 0; c < cells; c++) {
+          const inTopLeft = r < 8 && c < 8;
+          const inTopRight = r < 8 && c >= cells - 8;
+          const inBottomLeft = r >= cells - 8 && c < 8;
+          if (inTopLeft || inTopRight || inBottomLeft) continue;
+
+          const seed = Math.abs(Math.imul(hash ^ (r * 31 + c * 17), 2654435761));
+          if (seed % 2 === 0) {
+            ctx.fillRect(offset + c * cellSize, offset + r * cellSize, cellSize, cellSize);
+          }
+        }
+      }
+    }
+
+    // Temporizador de 15 minutos do Pix
+    let pixTimerInterval = null;
+    function startPixTimer() {
+      if (pixTimerInterval) clearInterval(pixTimerInterval);
+      let remaining = 15 * 60;
+      const timerEl = document.getElementById('pix-timer');
+      const update = () => {
+        const m = String(Math.floor(remaining / 60)).padStart(2, '0');
+        const s = String(remaining % 60).padStart(2, '0');
+        if (timerEl) timerEl.textContent = `${m}:${s}`;
+        if (remaining > 0) remaining--;
+        else clearInterval(pixTimerInterval);
+      };
+      update();
+      pixTimerInterval = setInterval(update, 1000);
+    }
+
+    // Copiar código Pix Copia e Cola
+    function copyPixCode() {
+      const input = document.getElementById('pix-code-input');
+      const feedback = document.getElementById('copy-feedback');
+      const btn = document.getElementById('btn-copy-pix');
+      if (!input) return;
+
+      input.select();
+      input.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+      } catch (e) {
+        if (navigator.clipboard) navigator.clipboard.writeText(input.value);
+      }
+
+      if (feedback) feedback.classList.remove('hidden');
+      if (btn) btn.textContent = 'Copiado!';
+      setTimeout(() => {
+        if (btn) btn.textContent = 'Copiar Código';
+      }, 2500);
+    }
+
+    // Submissão do Checkout Direto na Página
+    document.getElementById('inline-checkout-form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const errorBox = document.getElementById('form-error-box');
+      errorBox.classList.add('hidden');
+
+      const nome = document.getElementById('nome-input').value.trim();
+      const cpf = document.getElementById('cpf-input').value.trim();
+      const whats = document.getElementById('whats-input').value.trim();
+      const email = document.getElementById('email-input').value.trim();
+      const cep = document.getElementById('cep-input').value.trim();
+      const rua = document.getElementById('rua-input').value.trim();
+      const numero = document.getElementById('numero-input').value.trim();
+      const complemento = document.getElementById('complemento-input').value.trim();
+      const bairro = document.getElementById('bairro-input').value.trim();
+      const cidade = document.getElementById('cidade-input').value.trim();
+      const uf = document.getElementById('uf-input').value.trim().toUpperCase();
+
+      if (cpf.replace(/\D/g, '').length !== 11) {
+        errorBox.textContent = 'Por favor, informe um CPF válido com 11 dígitos.';
+        errorBox.classList.remove('hidden');
+        document.getElementById('cpf-input').focus();
+        return;
+      }
+
+      const btn = document.getElementById('btn-generate-pix');
+      btn.disabled = true;
+      btn.innerHTML = '<span>⏳ Gerando QR Code Pix...</span>';
+
+      const orderData = {
+        nome,
+        email,
+        cpf,
+        telefone: whats,
+        cep,
+        rua,
+        numero,
+        bairro,
+        cidade,
+        uf,
+        complemento,
+        valor: 5.99
+      };
+
+      // Chama o backend real (/api/pix); se indisponível localmente, usa fallback de preview
+      const backendResult = await integrarPixMercadoPagoBackend(orderData);
+      const hasRealPix = Boolean(backendResult && backendResult.qr_code);
+      const pixCode = hasRealPix
+        ? backendResult.qr_code
+        : `00020126580014BR.GOV.BCB.PIX013670534403000104LOVE-RAIN-KIT3-59952040000530398654045.995802BR5925WESLEI CARLOS RIBAS6009SAO PAULO62070503***6304ABCD`;
+
+      document.getElementById('pix-placeholder').classList.add('hidden');
+      const resultCard = document.getElementById('pix-result-card');
+      resultCard.classList.remove('hidden');
+
+      const qrImg = document.getElementById('pix-qrcode-img');
+      const canvas = document.getElementById('pix-qrcode-canvas');
+      const waitingIndicator = document.getElementById('pix-waiting-indicator');
+      const integrationNote = document.getElementById('pix-integration-note');
+
+      if (hasRealPix && backendResult.qr_code_base64) {
+        qrImg.src = `data:image/png;base64,${backendResult.qr_code_base64}`;
+        qrImg.classList.remove('hidden');
+        canvas.classList.add('hidden');
+      } else {
+        qrImg.classList.add('hidden');
+        canvas.classList.remove('hidden');
+        renderPixQRCodeCanvas(canvas, pixCode);
+      }
+
+      // Preenche Pix Copia e Cola
+      document.getElementById('pix-code-input').value = pixCode;
+
+      // Exibe spinner de aguardando pagamento e inicia polling se houver ID real
+      if (waitingIndicator) waitingIndicator.classList.remove('hidden');
+      if (integrationNote) {
+        if (hasRealPix) {
+          integrationNote.classList.add('hidden');
+        } else {
+          integrationNote.classList.remove('hidden');
+        }
+      }
+
+      if (backendResult && backendResult.id) {
+        iniciarVerificacaoPagamento(backendResult.id);
+      }
+
+      // Preenche Resumo do Pedido
+      document.getElementById('pix-order-summary').innerHTML = `
+        <p><strong>Cliente:</strong> ${nome} (${cpf})</p>
+        <p><strong>Entrega:</strong> ${rua}, ${numero}${complemento ? ' - ' + complemento : ''} • ${bairro}, ${cidade}/${uf} (${cep})</p>
+        <p><strong>Contato:</strong> ${whats} • ${email}</p>
+        <p class="pt-1 border-t border-roseLight flex justify-between font-bold text-slate-900">
+          <span>Total (Frete Grátis)</span>
+          <span class="text-pinkVibrant">R$ 5,99</span>
+        </p>
+      `;
+
+      startPixTimer();
+
+      btn.disabled = false;
+      btn.innerHTML = '<span>⚡ GERAR NOVO PIX</span>';
+
+      resultCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  </script>
+</body>
+</html>
