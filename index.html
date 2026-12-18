@@ -10,7 +10,7 @@
 
   <!-- TOPO -->
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-pink-100">
-    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
       <div class="flex items-center gap-2.5">
         <div class="w-9 h-9 rounded-full bg-pink-500 flex items-center justify-center text-white text-lg font-bold shadow-sm">
           ♥
@@ -32,270 +32,273 @@
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 py-6 sm:py-10 space-y-10">
+  <main class="max-w-6xl mx-auto px-4 py-6 sm:py-10 space-y-12">
 
-    <!-- PRODUTO + GALERIA -->
-    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-start">
+    <!-- GRADE PRINCIPAL: ESQUERDA (FOTOS EM CIMA + DETALHES EMBAIXO) | DIREITA (CAMPOS DE PREENCHER) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-      <!-- Galeria de Fotos Reais -->
-      <div class="space-y-3">
-        <div class="relative bg-white rounded-3xl border border-pink-100 shadow-sm overflow-hidden aspect-square flex items-center justify-center">
-          <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-full bg-pink-600 text-white text-xs font-bold shadow">
-            -80% OFF
-          </span>
-          <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold border border-amber-200">
-            KIT COM 3 UNIDADES
-          </span>
-          <img
-            id="main-photo"
-            src="./lipglos1.jpg"
-            alt="Kit com 3 Corações Lip Gloss Love Rain"
-            class="w-full h-full object-contain p-3 transition-opacity duration-200"
-          />
-        </div>
+      <!-- COLUNA ESQUERDA: GALERIA + DETALHES ABAIXO DAS IMAGENS -->
+      <div class="lg:col-span-6 space-y-6">
 
-        <!-- Miniaturas -->
-        <div class="grid grid-cols-3 gap-3" id="thumbs-container"></div>
-        <p class="text-center text-xs text-slate-500">
-          Toque nas fotos acima para ver cada detalhe do kit.
-        </p>
-      </div>
+        <!-- Galeria de Fotos Reais -->
+        <div class="space-y-3">
+          <div class="relative bg-white rounded-3xl border border-pink-100 shadow-sm overflow-hidden aspect-square flex items-center justify-center">
+            <span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-full bg-pink-600 text-white text-xs font-bold shadow">
+              -80% OFF
+            </span>
+            <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold border border-amber-200">
+              KIT COM 3 UNIDADES
+            </span>
+            <img
+              id="main-photo"
+              src="./lipglos1.jpg"
+              alt="Kit com 3 Corações Lip Gloss Love Rain"
+              class="w-full h-full object-contain p-3 transition-opacity duration-200"
+            />
+          </div>
 
-      <!-- Informações de Compra -->
-      <div class="space-y-5">
-        <div class="flex flex-wrap items-center gap-2 text-xs">
-          <span class="text-amber-500 font-bold">★★★★★ 4.9/5</span>
-          <span class="text-slate-500">(+1.420 kits vendidos este mês)</span>
-          <span class="px-2 py-0.5 rounded-full bg-pink-100 text-pink-700 font-bold">Mais Vendido</span>
-        </div>
-
-        <div>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
-            Kit com 3 Corações <span class="text-pink-500">Lip Gloss Love Rain</span>
-          </h1>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Cada estojo em formato de coração transparente vem com laço de cetim "LOVE RAIN", pompom macio e mini lip gloss/brilho labial com glitter. Perfeito para presentear crianças e adolescentes!
+          <!-- Miniaturas -->
+          <div class="grid grid-cols-3 gap-3" id="thumbs-container"></div>
+          <p class="text-center text-xs text-slate-500">
+            Toque nas fotos acima para ver cada detalhe do kit.
           </p>
         </div>
 
-        <!-- Preço -->
-        <div class="bg-white rounded-2xl border border-pink-100 p-5 shadow-sm flex items-center justify-between gap-4">
-          <div>
-            <div class="text-xs text-slate-400 line-through">De R$ 29,90</div>
-            <div class="flex items-baseline gap-2">
-              <span class="text-4xl font-black text-pink-600">R$ 5,99</span>
-              <span class="text-xs font-bold text-emerald-600">à vista no Pix</span>
-            </div>
-          </div>
-          <div class="px-3 py-1.5 rounded-xl bg-pink-50 border border-pink-200 text-pink-700 text-xs font-bold text-center">
-            Sai apenas R$ 1,99<br />cada coração!
-          </div>
-        </div>
-
-        <!-- Benefícios -->
-        <div class="grid grid-cols-2 gap-3">
-          <div class="bg-white rounded-2xl border border-pink-100 p-3.5 flex items-center gap-2.5">
-            <span class="text-xl">🚚</span>
-            <div class="leading-tight">
-              <div class="text-xs font-bold text-slate-800">Envio Grátis</div>
-              <div class="text-[11px] text-slate-500">Para todo o Brasil</div>
-            </div>
-          </div>
-          <div class="bg-white rounded-2xl border border-pink-100 p-3.5 flex items-center gap-2.5">
-            <span class="text-xl">📦</span>
-            <div class="leading-tight">
-              <div class="text-xs font-bold text-slate-800">Rastreio em até 24h</div>
-              <div class="text-[11px] text-slate-500">No e-mail e WhatsApp</div>
-            </div>
-          </div>
-        </div>
-
-        <a href="#checkout" class="block w-full text-center py-4 rounded-2xl bg-pink-500 hover:bg-pink-600 text-white font-extrabold text-base shadow-lg shadow-pink-500/25 transition">
-          🛒 IR PARA O CHECKOUT • R$ 5,99
-        </a>
-        <p class="text-center text-xs text-slate-500">
-          ⚡ Apenas Pix (Aprovação Imediata) via Mercado Pago
-        </p>
-      </div>
-    </section>
-
-    <!-- CHECKOUT NA MESMA PÁGINA -->
-    <section id="checkout" class="max-w-2xl mx-auto bg-white rounded-3xl shadow-xl border border-pink-100 overflow-hidden">
-
-      <!-- Cabeçalho do Checkout -->
-      <div class="bg-gradient-to-r from-pink-500 to-rose-500 text-white p-5 sm:p-6 flex items-center justify-between gap-4">
-        <div>
-          <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold uppercase tracking-wider mb-1">
-            ⚡ Pagamento Rápido via Pix
-          </span>
-          <h2 class="text-xl sm:text-2xl font-extrabold">Finalize seu pedido agora</h2>
-          <p class="text-xs sm:text-sm text-pink-100">Preencha seus dados e gere o QR Code Pix na hora.</p>
-        </div>
-        <div class="bg-white/15 backdrop-blur rounded-2xl px-4 py-2.5 text-center shrink-0">
-          <div class="text-[10px] font-semibold uppercase tracking-wide text-pink-100">Total c/ Frete</div>
-          <div class="text-xl font-black">R$ 5,99</div>
-        </div>
-      </div>
-
-      <!-- Resumo compacto -->
-      <div class="px-5 sm:px-6 py-4 bg-pink-50/70 border-b border-pink-100 flex items-center gap-3">
-        <img
-          src="./lipglos1.jpg"
-          alt="Miniatura do kit"
-          class="w-14 h-14 rounded-xl object-cover border border-pink-200 bg-white shrink-0"
-        />
-        <div class="flex-1 min-w-0">
-          <div class="font-bold text-sm text-slate-900 truncate">Kit com 3 Corações Lip Gloss Love Rain</div>
-          <div class="text-xs text-slate-500">Rosa Claro + Rosa Chiclete + Pink • Frete Grátis</div>
-        </div>
-        <div class="font-extrabold text-pink-600 text-sm shrink-0">R$ 5,99</div>
-      </div>
-
-      <!-- Formulário -->
-      <form id="checkout-form" class="p-5 sm:p-6 space-y-6">
-
-        <!-- 1. Dados Pessoais -->
-        <div class="space-y-4">
-          <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pink-600">
-            <span class="w-6 h-6 rounded-full bg-pink-100 flex items-center justify-center">1</span>
-            Seus Dados Pessoais
+        <!-- DETALHES DO PRODUTO ABAIXO DAS IMAGENS -->
+        <div class="bg-white rounded-3xl border border-pink-100 shadow-sm p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="text-amber-500 font-bold">★★★★★ 4.9/5</span>
+            <span class="text-slate-500">(+1.420 kits vendidos este mês)</span>
+            <span class="px-2 py-0.5 rounded-full bg-pink-100 text-pink-700 font-bold">Mais Vendido</span>
           </div>
 
           <div>
-            <label for="nome" class="block text-xs font-bold text-slate-700 mb-1">Nome Completo *</label>
-            <input id="nome" type="text" required placeholder="Ex: Maria Aparecida da Silva"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+              Kit com 3 Corações <span class="text-pink-500">Lip Gloss Love Rain</span>
+            </h1>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Cada estojo em formato de coração transparente vem com laço de cetim "LOVE RAIN", pompom macio e mini lip gloss/brilho labial com glitter. Perfeito para presentear crianças e adolescentes!
+            </p>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Preço -->
+          <div class="bg-pink-50/70 rounded-2xl border border-pink-100 p-4 flex items-center justify-between gap-4">
             <div>
-              <label for="cpf" class="block text-xs font-bold text-slate-700 mb-1">CPF *</label>
-              <input id="cpf" type="text" inputmode="numeric" maxlength="14" required placeholder="000.000.000-00"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              <div class="text-xs text-slate-400 line-through">De R$ 29,90</div>
+              <div class="flex items-baseline gap-2">
+                <span class="text-4xl font-black text-pink-600">R$ 5,99</span>
+                <span class="text-xs font-bold text-emerald-600">à vista no Pix</span>
+              </div>
             </div>
-            <div>
-              <label for="telefone" class="block text-xs font-bold text-slate-700 mb-1">Telefone / WhatsApp *</label>
-              <input id="telefone" type="tel" inputmode="numeric" maxlength="15" required placeholder="(11) 99999-9999"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+            <div class="px-3 py-2 rounded-xl bg-white border border-pink-200 text-pink-700 text-xs font-bold text-center shrink-0">
+              Sai apenas R$ 1,99<br />cada coração!
             </div>
           </div>
 
-          <div>
-            <label for="email" class="block text-xs font-bold text-slate-700 mb-1">E-mail (para receber o rastreio em 24h) *</label>
-            <input id="email" type="email" required placeholder="seuemail@exemplo.com"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+          <!-- Benefícios -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="bg-pink-50/40 rounded-2xl border border-pink-100 p-3.5 flex items-center gap-2.5">
+              <span class="text-xl">🚚</span>
+              <div class="leading-tight">
+                <div class="text-xs font-bold text-slate-800">Envio Grátis</div>
+                <div class="text-[11px] text-slate-500">Para todo o Brasil</div>
+              </div>
+            </div>
+            <div class="bg-pink-50/40 rounded-2xl border border-pink-100 p-3.5 flex items-center gap-2.5">
+              <span class="text-xl">📦</span>
+              <div class="leading-tight">
+                <div class="text-xs font-bold text-slate-800">Rastreio em até 24h</div>
+                <div class="text-[11px] text-slate-500">No e-mail e WhatsApp</div>
+              </div>
+            </div>
           </div>
+
+          <p class="text-center text-xs text-slate-500 pt-1">
+            ⚡ Apenas Pix (Aprovação Imediata) via Mercado Pago
+          </p>
         </div>
 
-        <hr class="border-pink-100" />
+      </div>
 
-        <!-- 2. Endereço de Entrega -->
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pink-600">
-              <span class="w-6 h-6 rounded-full bg-pink-100 flex items-center justify-center">2</span>
-              Endereço de Entrega
-            </div>
-            <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">
-              🚚 Frete Grátis
+      <!-- COLUNA DIREITA: CAMPOS DE PREENCHER AO LADO DOS DETALHES -->
+      <div id="checkout" class="lg:col-span-6 bg-white rounded-3xl shadow-xl border border-pink-100 overflow-hidden">
+
+        <!-- Cabeçalho do Checkout -->
+        <div class="bg-gradient-to-r from-pink-500 to-rose-500 text-white p-5 sm:p-6 flex items-center justify-between gap-4">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold uppercase tracking-wider mb-1">
+              ⚡ Pagamento Rápido via Pix
             </span>
+            <h2 class="text-xl sm:text-2xl font-extrabold">Finalize seu pedido agora</h2>
+            <p class="text-xs sm:text-sm text-pink-100">Preencha seus dados e gere o QR Code Pix na hora.</p>
           </div>
+          <div class="bg-white/15 backdrop-blur rounded-2xl px-4 py-2.5 text-center shrink-0">
+            <div class="text-[10px] font-semibold uppercase tracking-wide text-pink-100">Total c/ Frete</div>
+            <div class="text-xl font-black">R$ 5,99</div>
+          </div>
+        </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <!-- Resumo compacto -->
+        <div class="px-5 sm:px-6 py-4 bg-pink-50/70 border-b border-pink-100 flex items-center gap-3">
+          <img
+            src="./lipglos1.jpg"
+            alt="Miniatura do kit"
+            class="w-14 h-14 rounded-xl object-cover border border-pink-200 bg-white shrink-0"
+          />
+          <div class="flex-1 min-w-0">
+            <div class="font-bold text-sm text-slate-900 truncate">Kit com 3 Corações Lip Gloss Love Rain</div>
+            <div class="text-xs text-slate-500">Rosa Claro + Rosa Chiclete + Pink • Frete Grátis</div>
+          </div>
+          <div class="font-extrabold text-pink-600 text-sm shrink-0">R$ 5,99</div>
+        </div>
+
+        <!-- Formulário -->
+        <form id="checkout-form" class="p-5 sm:p-6 space-y-6">
+
+          <!-- 1. Dados Pessoais -->
+          <div class="space-y-4">
+            <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pink-600">
+              <span class="w-6 h-6 rounded-full bg-pink-100 flex items-center justify-center">1</span>
+              Seus Dados Pessoais
+            </div>
+
             <div>
-              <label for="cep" class="block text-xs font-bold text-slate-700 mb-1">CEP *</label>
-              <input id="cep" type="text" inputmode="numeric" maxlength="9" required placeholder="00000-000"
+              <label for="nome" class="block text-xs font-bold text-slate-700 mb-1">Nome Completo *</label>
+              <input id="nome" type="text" required placeholder="Ex: Maria Aparecida da Silva"
                 class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
             </div>
-            <div class="sm:col-span-2">
-              <label for="rua" class="block text-xs font-bold text-slate-700 mb-1">Endereço / Rua *</label>
-              <input id="rua" type="text" required placeholder="Nome da rua ou avenida"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
-            </div>
-          </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="cpf" class="block text-xs font-bold text-slate-700 mb-1">CPF *</label>
+                <input id="cpf" type="text" inputmode="numeric" maxlength="14" required placeholder="000.000.000-00"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+              <div>
+                <label for="telefone" class="block text-xs font-bold text-slate-700 mb-1">Telefone / WhatsApp *</label>
+                <input id="telefone" type="tel" inputmode="numeric" maxlength="15" required placeholder="(11) 99999-9999"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+            </div>
+
             <div>
-              <label for="numero" class="block text-xs font-bold text-slate-700 mb-1">Número *</label>
-              <input id="numero" type="text" required placeholder="Ex: 123"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
-            </div>
-            <div class="sm:col-span-2">
-              <label for="complemento" class="block text-xs font-bold text-slate-700 mb-1">Complemento (opcional)</label>
-              <input id="complemento" type="text" placeholder="Apto, bloco, casa, referência..."
+              <label for="email" class="block text-xs font-bold text-slate-700 mb-1">E-mail (para receber o rastreio em 24h) *</label>
+              <input id="email" type="email" required placeholder="seuemail@exemplo.com"
                 class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
             </div>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-6 gap-4">
-            <div class="sm:col-span-2">
-              <label for="bairro" class="block text-xs font-bold text-slate-700 mb-1">Bairro *</label>
-              <input id="bairro" type="text" required placeholder="Seu bairro"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+          <hr class="border-pink-100" />
+
+          <!-- 2. Endereço de Entrega -->
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pink-600">
+                <span class="w-6 h-6 rounded-full bg-pink-100 flex items-center justify-center">2</span>
+                Endereço de Entrega
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">
+                🚚 Frete Grátis
+              </span>
             </div>
-            <div class="sm:col-span-3">
-              <label for="cidade" class="block text-xs font-bold text-slate-700 mb-1">Cidade *</label>
-              <input id="cidade" type="text" required placeholder="Sua cidade"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label for="cep" class="block text-xs font-bold text-slate-700 mb-1">CEP *</label>
+                <input id="cep" type="text" inputmode="numeric" maxlength="9" required placeholder="00000-000"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="rua" class="block text-xs font-bold text-slate-700 mb-1">Endereço / Rua *</label>
+                <input id="rua" type="text" required placeholder="Nome da rua ou avenida"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
             </div>
-            <div class="sm:col-span-1">
-              <label for="uf" class="block text-xs font-bold text-slate-700 mb-1">UF *</label>
-              <input id="uf" type="text" maxlength="2" required placeholder="PA"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm uppercase focus:outline-none focus:ring-2 focus:ring-pink-400" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label for="numero" class="block text-xs font-bold text-slate-700 mb-1">Número *</label>
+                <input id="numero" type="text" required placeholder="Ex: 123"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="complemento" class="block text-xs font-bold text-slate-700 mb-1">Complemento (opcional)</label>
+                <input id="complemento" type="text" placeholder="Apto, bloco, casa, referência..."
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-6 gap-4">
+              <div class="sm:col-span-2">
+                <label for="bairro" class="block text-xs font-bold text-slate-700 mb-1">Bairro *</label>
+                <input id="bairro" type="text" required placeholder="Seu bairro"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+              <div class="sm:col-span-3">
+                <label for="cidade" class="block text-xs font-bold text-slate-700 mb-1">Cidade *</label>
+                <input id="cidade" type="text" required placeholder="Sua cidade"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
+              <div class="sm:col-span-1">
+                <label for="uf" class="block text-xs font-bold text-slate-700 mb-1">UF *</label>
+                <input id="uf" type="text" maxlength="2" required placeholder="PA"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm uppercase focus:outline-none focus:ring-2 focus:ring-pink-400" />
+              </div>
             </div>
           </div>
-        </div>
 
-        <button
-          id="btn-gerar-pix"
-          type="submit"
-          class="w-full py-4 rounded-2xl bg-pink-500 hover:bg-pink-600 text-white font-extrabold text-base shadow-lg shadow-pink-500/25 transition cursor-pointer"
-        >
-          ⚡ FINALIZAR COMPRA E GERAR PIX
-        </button>
+          <button
+            id="btn-gerar-pix"
+            type="submit"
+            class="w-full py-4 rounded-2xl bg-pink-500 hover:bg-pink-600 text-white font-extrabold text-base shadow-lg shadow-pink-500/25 transition cursor-pointer"
+          >
+            ⚡ FINALIZAR COMPRA E GERAR PIX
+          </button>
 
-        <p id="form-error" class="hidden text-center text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl p-3"></p>
+          <p id="form-error" class="hidden text-center text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl p-3"></p>
 
-        <p class="text-center text-xs text-slate-500">
-          🔒 Seus dados estão seguros. O QR Code Pix aparecerá logo abaixo assim que você confirmar.
-        </p>
-      </form>
+          <p class="text-center text-xs text-slate-500">
+            🔒 Seus dados estão seguros. O QR Code Pix aparecerá logo abaixo assim que você confirmar.
+          </p>
+        </form>
 
-      <!-- ÁREA DO PIX GERADO -->
-      <div id="pix-container" class="hidden p-5 sm:p-6 bg-emerald-50/40 border-t border-emerald-200 text-center space-y-4">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
-          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-          Aguardando pagamento Pix...
-        </div>
-
-        <h3 class="text-lg font-extrabold text-slate-900">Escaneie o QR Code para pagar R$ 5,99</h3>
-        <p class="text-xs text-slate-600">Expira em: <strong id="pix-timer" class="text-emerald-700">15:00</strong></p>
-
-        <div class="bg-white p-4 rounded-2xl border border-emerald-200 inline-block shadow-sm">
-          <img id="pix-qr-img" src="" alt="QR Code Pix" class="w-52 h-52 mx-auto object-contain" />
-        </div>
-
-        <div class="max-w-md mx-auto space-y-2 text-left">
-          <label for="pix-copia-cola" class="block text-xs font-bold text-slate-700">Pix Copia e Cola:</label>
-          <div class="flex gap-2">
-            <input id="pix-copia-cola" type="text" readonly
-              class="flex-1 px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-700" />
-            <button id="btn-copiar-pix" type="button"
-              class="px-4 py-2.5 rounded-xl bg-pink-500 hover:bg-pink-600 text-white text-xs font-bold shrink-0 cursor-pointer">
-              Copiar Código
-            </button>
+        <!-- ÁREA DO PIX GERADO -->
+        <div id="pix-container" class="hidden p-5 sm:p-6 bg-emerald-50/40 border-t border-emerald-200 text-center space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Aguardando pagamento Pix...
           </div>
+
+          <h3 class="text-lg font-extrabold text-slate-900">Escaneie o QR Code para pagar R$ 5,99</h3>
+          <p class="text-xs text-slate-600">Expira em: <strong id="pix-timer" class="text-emerald-700">15:00</strong></p>
+
+          <div class="bg-white p-4 rounded-2xl border border-emerald-200 inline-block shadow-sm">
+            <img id="pix-qr-img" src="" alt="QR Code Pix" class="w-52 h-52 mx-auto object-contain" />
+          </div>
+
+          <div class="max-w-md mx-auto space-y-2 text-left">
+            <label for="pix-copia-cola" class="block text-xs font-bold text-slate-700">Pix Copia e Cola:</label>
+            <div class="flex gap-2">
+              <input id="pix-copia-cola" type="text" readonly
+                class="flex-1 px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-700" />
+              <button id="btn-copiar-pix" type="button"
+                class="px-4 py-2.5 rounded-xl bg-pink-500 hover:bg-pink-600 text-white text-xs font-bold shrink-0 cursor-pointer">
+                Copiar Código
+              </button>
+            </div>
+          </div>
+
+          <p class="text-xs text-slate-500">
+            Assim que o pagamento for confirmado pelo banco, você será redirecionado automaticamente para a tela de confirmação.
+          </p>
         </div>
 
-        <p class="text-xs text-slate-500">
-          Assim que o pagamento for confirmado pelo banco, você será redirecionado automaticamente para a tela de confirmação.
-        </p>
       </div>
 
     </section>
 
     <!-- FAQ -->
-    <section class="max-w-2xl mx-auto space-y-3">
+    <section class="max-w-3xl mx-auto space-y-3">
       <h2 class="text-center text-lg font-extrabold text-slate-900 mb-4">Perguntas Frequentes</h2>
 
       <details class="bg-white rounded-2xl border border-pink-100 p-4 group" open>
